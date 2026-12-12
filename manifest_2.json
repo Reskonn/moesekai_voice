@@ -1,915 +1,345 @@
 {
-  "version": 1,
-  "title": "美的回响 · 全语音",
-  "format": "wav",
-  "baseUrl": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/",
-  "totalCues": 113,
-  "matched": 113,
-  "missing": 0,
-  "voices": {
+  "schema": "moesekai-story-voice/1",
+  "storyId": "proj_cfb0ab1e8735",
+  "lines": {
     "sc_classroom_b6": {
-      "beatId": "sc_classroom_b6",
-      "speaker": "天马咲希",
-      "file": "sc_classroom_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_classroom_b6.wav",
-      "duration": 7.7,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_classroom_b6.wav"
     },
     "sc_classroom_b8": {
-      "beatId": "sc_classroom_b8",
-      "speaker": "天马咲希",
-      "file": "sc_classroom_b8.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_classroom_b8.wav",
-      "duration": 7.98,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_classroom_b8.wav"
     },
     "sc_classroom_b9": {
-      "beatId": "sc_classroom_b9",
-      "speaker": "天马咲希",
-      "file": "sc_classroom_b9.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_classroom_b9.wav",
-      "duration": 11.1,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_classroom_b9.wav"
     },
     "sc_classroom_b11": {
-      "beatId": "sc_classroom_b11",
-      "speaker": "望月穗波",
-      "file": "sc_classroom_b11.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_classroom_b11.wav",
-      "duration": 7.02,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_classroom_b11.wav"
     },
     "sc_classroom_b12": {
-      "beatId": "sc_classroom_b12",
-      "speaker": "望月穗波",
-      "file": "sc_classroom_b12.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_classroom_b12.wav",
-      "duration": 5.9,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_classroom_b12.wav"
     },
     "sc_classroom_b14": {
-      "beatId": "sc_classroom_b14",
-      "speaker": "天马咲希",
-      "file": "sc_classroom_b14.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_classroom_b14.wav",
-      "duration": 6.48,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_classroom_b14.wav"
     },
     "sc_rooftop_b3": {
-      "beatId": "sc_rooftop_b3",
-      "speaker": "星乃一歌",
-      "file": "sc_rooftop_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_rooftop_b3.wav",
-      "duration": 3.8,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_rooftop_b3.wav"
     },
     "sc_rooftop_b4": {
-      "beatId": "sc_rooftop_b4",
-      "speaker": "星乃一歌",
-      "file": "sc_rooftop_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_rooftop_b4.wav",
-      "duration": 6.14,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_rooftop_b4.wav"
     },
     "sc_rooftop_b6": {
-      "beatId": "sc_rooftop_b6",
-      "speaker": "星乃一歌",
-      "file": "sc_rooftop_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_rooftop_b6.wav",
-      "duration": 4.56,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_rooftop_b6.wav"
     },
     "sc_rooftop_b8": {
-      "beatId": "sc_rooftop_b8",
-      "speaker": "星乃一歌",
-      "file": "sc_rooftop_b8.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_rooftop_b8.wav",
-      "duration": 3.3,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_rooftop_b8.wav"
     },
     "sc_hallway_b3": {
-      "beatId": "sc_hallway_b3",
-      "speaker": "望月穗波",
-      "file": "sc_hallway_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_hallway_b3.wav",
-      "duration": 4.96,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_hallway_b3.wav"
     },
     "sc_hallway_b4": {
-      "beatId": "sc_hallway_b4",
-      "speaker": "星乃一歌",
-      "file": "sc_hallway_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_hallway_b4.wav",
-      "duration": 4.92,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_hallway_b4.wav"
     },
     "sc_hallway_b6": {
-      "beatId": "sc_hallway_b6",
-      "speaker": "望月穗波",
-      "file": "sc_hallway_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_hallway_b6.wav",
-      "duration": 6.9,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_hallway_b6.wav"
     },
     "sc_hallway_b7": {
-      "beatId": "sc_hallway_b7",
-      "speaker": "星乃一歌",
-      "file": "sc_hallway_b7.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_hallway_b7.wav",
-      "duration": 5.56,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_hallway_b7.wav"
     },
     "sc_vending_b2": {
-      "beatId": "sc_vending_b2",
-      "speaker": "天马咲希",
-      "file": "sc_vending_b2.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_vending_b2.wav",
-      "duration": 3.96,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_vending_b2.wav"
     },
     "sc_vending_b3": {
-      "beatId": "sc_vending_b3",
-      "speaker": "天马咲希",
-      "file": "sc_vending_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_vending_b3.wav",
-      "duration": 8.14,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_vending_b3.wav"
     },
     "sc_vending_b4": {
-      "beatId": "sc_vending_b4",
-      "speaker": "望月穗波",
-      "file": "sc_vending_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_vending_b4.wav",
-      "duration": 7.58,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_vending_b4.wav"
     },
     "sc_vending_b6": {
-      "beatId": "sc_vending_b6",
-      "speaker": "天马咲希",
-      "file": "sc_vending_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_vending_b6.wav",
-      "duration": 5.18,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_vending_b6.wav"
     },
     "sc_vending_b7": {
-      "beatId": "sc_vending_b7",
-      "speaker": "望月穗波",
-      "file": "sc_vending_b7.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_vending_b7.wav",
-      "duration": 2.94,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_vending_b7.wav"
     },
     "sc_vending_b8": {
-      "beatId": "sc_vending_b8",
-      "speaker": "望月穗波",
-      "file": "sc_vending_b8.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_vending_b8.wav",
-      "duration": 6.3,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_vending_b8.wav"
     },
     "sc_vending_b10": {
-      "beatId": "sc_vending_b10",
-      "speaker": "天马咲希",
-      "file": "sc_vending_b10.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_vending_b10.wav",
-      "duration": 8.2,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_vending_b10.wav"
     },
     "sc_merge1_b3": {
-      "beatId": "sc_merge1_b3",
-      "speaker": "天马咲希",
-      "file": "sc_merge1_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_merge1_b3.wav",
-      "duration": 8.76,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_merge1_b3.wav"
     },
     "sc_merge1_b4": {
-      "beatId": "sc_merge1_b4",
-      "speaker": "星乃一歌",
-      "file": "sc_merge1_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_merge1_b4.wav",
-      "duration": 2.18,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_merge1_b4.wav"
     },
     "sc_merge1_b5": {
-      "beatId": "sc_merge1_b5",
-      "speaker": "天马咲希",
-      "file": "sc_merge1_b5.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_merge1_b5.wav",
-      "duration": 4.32,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_merge1_b5.wav"
     },
     "sc_merge1_b6": {
-      "beatId": "sc_merge1_b6",
-      "speaker": "天马咲希",
-      "file": "sc_merge1_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_merge1_b6.wav",
-      "duration": 8.9,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_merge1_b6.wav"
     },
     "sc_merge1_b8": {
-      "beatId": "sc_merge1_b8",
-      "speaker": "星乃一歌",
-      "file": "sc_merge1_b8.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_merge1_b8.wav",
-      "duration": 3.44,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_merge1_b8.wav"
     },
     "sc_merge1_b9": {
-      "beatId": "sc_merge1_b9",
-      "speaker": "天马咲希",
-      "file": "sc_merge1_b9.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_merge1_b9.wav",
-      "duration": 4.22,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_merge1_b9.wav"
     },
     "sc_crepe_b3": {
-      "beatId": "sc_crepe_b3",
-      "speaker": "天马咲希",
-      "file": "sc_crepe_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_crepe_b3.wav",
-      "duration": 7.24,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_crepe_b3.wav"
     },
     "sc_crepe_b4": {
-      "beatId": "sc_crepe_b4",
-      "speaker": "桃井爱莉",
-      "file": "sc_crepe_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_crepe_b4.wav",
-      "duration": 4.8,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_crepe_b4.wav"
     },
     "sc_crepe_b5": {
-      "beatId": "sc_crepe_b5",
-      "speaker": "天马咲希",
-      "file": "sc_crepe_b5.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_crepe_b5.wav",
-      "duration": 3.82,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_crepe_b5.wav"
     },
     "sc_crepe_b6": {
-      "beatId": "sc_crepe_b6",
-      "speaker": "桃井爱莉",
-      "file": "sc_crepe_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_crepe_b6.wav",
-      "duration": 4.06,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_crepe_b6.wav"
     },
     "sc_crepe_b8": {
-      "beatId": "sc_crepe_b8",
-      "speaker": "桃井爱莉",
-      "file": "sc_crepe_b8.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_crepe_b8.wav",
-      "duration": 6.86,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_crepe_b8.wav"
     },
     "sc_crepe_b9": {
-      "beatId": "sc_crepe_b9",
-      "speaker": "天马咲希",
-      "file": "sc_crepe_b9.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_crepe_b9.wav",
-      "duration": 2.7,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_crepe_b9.wav"
     },
     "sc_crepe_b11": {
-      "beatId": "sc_crepe_b11",
-      "speaker": "天马咲希",
-      "file": "sc_crepe_b11.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_crepe_b11.wav",
-      "duration": 2.42,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_crepe_b11.wav"
     },
     "sc_crepe_b12": {
-      "beatId": "sc_crepe_b12",
-      "speaker": "桃井爱莉",
-      "file": "sc_crepe_b12.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_crepe_b12.wav",
-      "duration": 4.32,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_crepe_b12.wav"
     },
     "sc_home_b3": {
-      "beatId": "sc_home_b3",
-      "speaker": "望月穗波",
-      "file": "sc_home_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_home_b3.wav",
-      "duration": 5.5,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_home_b3.wav"
     },
     "sc_home_b4": {
-      "beatId": "sc_home_b4",
-      "speaker": "望月穗波",
-      "file": "sc_home_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_home_b4.wav",
-      "duration": 7.62,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_home_b4.wav"
     },
     "sc_home_b6": {
-      "beatId": "sc_home_b6",
-      "speaker": "望月穗波",
-      "file": "sc_home_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_home_b6.wav",
-      "duration": 6.98,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_home_b6.wav"
     },
     "sc_home_b7": {
-      "beatId": "sc_home_b7",
-      "speaker": "望月穗波",
-      "file": "sc_home_b7.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_home_b7.wav",
-      "duration": 4.46,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_home_b7.wav"
     },
     "sc_home_b9": {
-      "beatId": "sc_home_b9",
-      "speaker": "望月穗波",
-      "file": "sc_home_b9.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_home_b9.wav",
-      "duration": 3.8,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_home_b9.wav"
     },
     "sc_home_b10": {
-      "beatId": "sc_home_b10",
-      "speaker": "望月穗波",
-      "file": "sc_home_b10.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_home_b10.wav",
-      "duration": 4.52,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_home_b10.wav"
     },
     "sc_tenma_b3": {
-      "beatId": "sc_tenma_b3",
-      "speaker": "天马咲希",
-      "file": "sc_tenma_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_tenma_b3.wav",
-      "duration": 7.26,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_tenma_b3.wav"
     },
     "sc_tenma_b4": {
-      "beatId": "sc_tenma_b4",
-      "speaker": "天马咲希",
-      "file": "sc_tenma_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_tenma_b4.wav",
-      "duration": 7.22,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_tenma_b4.wav"
     },
     "sc_tenma_b6": {
-      "beatId": "sc_tenma_b6",
-      "speaker": "天马咲希",
-      "file": "sc_tenma_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_tenma_b6.wav",
-      "duration": 5.6,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_tenma_b6.wav"
     },
     "sc_tenma_b7": {
-      "beatId": "sc_tenma_b7",
-      "speaker": "天马咲希",
-      "file": "sc_tenma_b7.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_tenma_b7.wav",
-      "duration": 6.06,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_tenma_b7.wav"
     },
     "sc_tenma_b9": {
-      "beatId": "sc_tenma_b9",
-      "speaker": "天马咲希",
-      "file": "sc_tenma_b9.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_tenma_b9.wav",
-      "duration": 4.84,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_tenma_b9.wav"
     },
     "sc_tenma_b11": {
-      "beatId": "sc_tenma_b11",
-      "speaker": "天马咲希",
-      "file": "sc_tenma_b11.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_tenma_b11.wav",
-      "duration": 5.52,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_tenma_b11.wav"
     },
     "sc_walk_b3": {
-      "beatId": "sc_walk_b3",
-      "speaker": "日野森雫",
-      "file": "sc_walk_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_walk_b3.wav",
-      "duration": 4.12,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_walk_b3.wav"
     },
     "sc_walk_b4": {
-      "beatId": "sc_walk_b4",
-      "speaker": "日野森雫",
-      "file": "sc_walk_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_walk_b4.wav",
-      "duration": 8.44,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_walk_b4.wav"
     },
     "sc_walk_b6": {
-      "beatId": "sc_walk_b6",
-      "speaker": "日野森雫",
-      "file": "sc_walk_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_walk_b6.wav",
-      "duration": 3.52,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_walk_b6.wav"
     },
     "sc_walk_b7": {
-      "beatId": "sc_walk_b7",
-      "speaker": "日野森雫",
-      "file": "sc_walk_b7.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_walk_b7.wav",
-      "duration": 3.88,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_walk_b7.wav"
     },
     "sc_walk_b9": {
-      "beatId": "sc_walk_b9",
-      "speaker": "日野森雫",
-      "file": "sc_walk_b9.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_walk_b9.wav",
-      "duration": 6.48,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_walk_b9.wav"
     },
     "sc_dusk_honami_b4": {
-      "beatId": "sc_dusk_honami_b4",
-      "speaker": "望月穗波",
-      "file": "sc_dusk_honami_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_honami_b4.wav",
-      "duration": 2.42,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_honami_b4.wav"
     },
     "sc_dusk_honami_b5": {
-      "beatId": "sc_dusk_honami_b5",
-      "speaker": "望月穗波",
-      "file": "sc_dusk_honami_b5.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_honami_b5.wav",
-      "duration": 6.36,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_honami_b5.wav"
     },
     "sc_dusk_honami_b6": {
-      "beatId": "sc_dusk_honami_b6",
-      "speaker": "望月穗波",
-      "file": "sc_dusk_honami_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_honami_b6.wav",
-      "duration": 3.4,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_honami_b6.wav"
     },
     "sc_dusk_honami_b8": {
-      "beatId": "sc_dusk_honami_b8",
-      "speaker": "望月穗波",
-      "file": "sc_dusk_honami_b8.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_honami_b8.wav",
-      "duration": 5.58,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_honami_b8.wav"
     },
     "sc_dusk_honami_b10": {
-      "beatId": "sc_dusk_honami_b10",
-      "speaker": "望月穗波",
-      "file": "sc_dusk_honami_b10.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_honami_b10.wav",
-      "duration": 3.88,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_honami_b10.wav"
     },
     "sc_dusk_honami_b11": {
-      "beatId": "sc_dusk_honami_b11",
-      "speaker": "望月穗波",
-      "file": "sc_dusk_honami_b11.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_honami_b11.wav",
-      "duration": 3.16,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_honami_b11.wav"
     },
     "sc_dusk_saki_b3": {
-      "beatId": "sc_dusk_saki_b3",
-      "speaker": "天马咲希",
-      "file": "sc_dusk_saki_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_saki_b3.wav",
-      "duration": 4.48,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_saki_b3.wav"
     },
     "sc_dusk_saki_b5": {
-      "beatId": "sc_dusk_saki_b5",
-      "speaker": "天马咲希",
-      "file": "sc_dusk_saki_b5.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_saki_b5.wav",
-      "duration": 1.06,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_saki_b5.wav"
     },
     "sc_dusk_saki_b6": {
-      "beatId": "sc_dusk_saki_b6",
-      "speaker": "天马咲希",
-      "file": "sc_dusk_saki_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_saki_b6.wav",
-      "duration": 3.96,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_saki_b6.wav"
     },
     "sc_dusk_saki_b8": {
-      "beatId": "sc_dusk_saki_b8",
-      "speaker": "天马咲希",
-      "file": "sc_dusk_saki_b8.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_saki_b8.wav",
-      "duration": 6.64,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_saki_b8.wav"
     },
     "sc_dusk_saki_b9": {
-      "beatId": "sc_dusk_saki_b9",
-      "speaker": "天马咲希",
-      "file": "sc_dusk_saki_b9.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_saki_b9.wav",
-      "duration": 5.68,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_saki_b9.wav"
     },
     "sc_dusk_saki_b10": {
-      "beatId": "sc_dusk_saki_b10",
-      "speaker": "天马咲希",
-      "file": "sc_dusk_saki_b10.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_saki_b10.wav",
-      "duration": 5.58,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_saki_b10.wav"
     },
     "sc_dusk_saki_b12": {
-      "beatId": "sc_dusk_saki_b12",
-      "speaker": "天马咲希",
-      "file": "sc_dusk_saki_b12.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_saki_b12.wav",
-      "duration": 5.58,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_saki_b12.wav"
     },
     "sc_dusk_saki_b13": {
-      "beatId": "sc_dusk_saki_b13",
-      "speaker": "天马咲希",
-      "file": "sc_dusk_saki_b13.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_dusk_saki_b13.wav",
-      "duration": 7.14,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_dusk_saki_b13.wav"
     },
     "sc_night_b4": {
-      "beatId": "sc_night_b4",
-      "speaker": "日野森志步",
-      "file": "sc_night_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_b4.wav",
-      "duration": 1.18,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_b4.wav"
     },
     "sc_night_b5": {
-      "beatId": "sc_night_b5",
-      "speaker": "日野森志步",
-      "file": "sc_night_b5.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_b5.wav",
-      "duration": 3.84,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_b5.wav"
     },
     "sc_night_b7": {
-      "beatId": "sc_night_b7",
-      "speaker": "星乃一歌",
-      "file": "sc_night_b7.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_b7.wav",
-      "duration": 1.14,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_b7.wav"
     },
     "sc_night_b9": {
-      "beatId": "sc_night_b9",
-      "speaker": "星乃一歌",
-      "file": "sc_night_b9.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_b9.wav",
-      "duration": 2.82,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_b9.wav"
     },
     "sc_night_b10": {
-      "beatId": "sc_night_b10",
-      "speaker": "日野森志步",
-      "file": "sc_night_b10.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_b10.wav",
-      "duration": 1.62,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_b10.wav"
     },
     "sc_night_b11": {
-      "beatId": "sc_night_b11",
-      "speaker": "日野森志步",
-      "file": "sc_night_b11.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_b11.wav",
-      "duration": 4.36,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_b11.wav"
     },
     "sc_night_b13": {
-      "beatId": "sc_night_b13",
-      "speaker": "星乃一歌",
-      "file": "sc_night_b13.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_b13.wav",
-      "duration": 6.2,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_b13.wav"
     },
     "sc_call_honami_b3": {
-      "beatId": "sc_call_honami_b3",
-      "speaker": "日野森志步",
-      "file": "sc_call_honami_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_call_honami_b3.wav",
-      "duration": 2.82,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_call_honami_b3.wav"
     },
     "sc_call_honami_b4": {
-      "beatId": "sc_call_honami_b4",
-      "speaker": "日野森志步",
-      "file": "sc_call_honami_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_call_honami_b4.wav",
-      "duration": 4.72,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_call_honami_b4.wav"
     },
     "sc_call_honami_b6": {
-      "beatId": "sc_call_honami_b6",
-      "speaker": "星乃一歌",
-      "file": "sc_call_honami_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_call_honami_b6.wav",
-      "duration": 3.96,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_call_honami_b6.wav"
     },
     "sc_call_honami_b8": {
-      "beatId": "sc_call_honami_b8",
-      "speaker": "日野森志步",
-      "file": "sc_call_honami_b8.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_call_honami_b8.wav",
-      "duration": 1.7,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_call_honami_b8.wav"
     },
     "sc_call_saki_b3": {
-      "beatId": "sc_call_saki_b3",
-      "speaker": "日野森志步",
-      "file": "sc_call_saki_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_call_saki_b3.wav",
-      "duration": 2.58,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_call_saki_b3.wav"
     },
     "sc_call_saki_b4": {
-      "beatId": "sc_call_saki_b4",
-      "speaker": "日野森志步",
-      "file": "sc_call_saki_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_call_saki_b4.wav",
-      "duration": 6.42,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_call_saki_b4.wav"
     },
     "sc_call_saki_b6": {
-      "beatId": "sc_call_saki_b6",
-      "speaker": "星乃一歌",
-      "file": "sc_call_saki_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_call_saki_b6.wav",
-      "duration": 3.64,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_call_saki_b6.wav"
     },
     "sc_call_saki_b8": {
-      "beatId": "sc_call_saki_b8",
-      "speaker": "日野森志步",
-      "file": "sc_call_saki_b8.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_call_saki_b8.wav",
-      "duration": 2.14,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_call_saki_b8.wav"
     },
     "sc_call_walk_b3": {
-      "beatId": "sc_call_walk_b3",
-      "speaker": "日野森志步",
-      "file": "sc_call_walk_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_call_walk_b3.wav",
-      "duration": 3.16,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_call_walk_b3.wav"
     },
     "sc_call_walk_b4": {
-      "beatId": "sc_call_walk_b4",
-      "speaker": "日野森志步",
-      "file": "sc_call_walk_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_call_walk_b4.wav",
-      "duration": 3.12,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_call_walk_b4.wav"
     },
     "sc_call_walk_b6": {
-      "beatId": "sc_call_walk_b6",
-      "speaker": "星乃一歌",
-      "file": "sc_call_walk_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_call_walk_b6.wav",
-      "duration": 3.36,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_call_walk_b6.wav"
     },
     "sc_call_walk_b8": {
-      "beatId": "sc_call_walk_b8",
-      "speaker": "日野森志步",
-      "file": "sc_call_walk_b8.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_call_walk_b8.wav",
-      "duration": 2.18,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_call_walk_b8.wav"
     },
     "sc_night_end_b3": {
-      "beatId": "sc_night_end_b3",
-      "speaker": "日野森志步",
-      "file": "sc_night_end_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_end_b3.wav",
-      "duration": 4.08,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_end_b3.wav"
     },
     "sc_night_end_b4": {
-      "beatId": "sc_night_end_b4",
-      "speaker": "星乃一歌",
-      "file": "sc_night_end_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_end_b4.wav",
-      "duration": 2.42,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_end_b4.wav"
     },
     "sc_night_end_b6": {
-      "beatId": "sc_night_end_b6",
-      "speaker": "日野森志步",
-      "file": "sc_night_end_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_end_b6.wav",
-      "duration": 3.48,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_end_b6.wav"
     },
     "sc_night_end_b7": {
-      "beatId": "sc_night_end_b7",
-      "speaker": "日野森志步",
-      "file": "sc_night_end_b7.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_end_b7.wav",
-      "duration": 3.64,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_end_b7.wav"
     },
     "sc_night_end_b8": {
-      "beatId": "sc_night_end_b8",
-      "speaker": "星乃一歌",
-      "file": "sc_night_end_b8.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_end_b8.wav",
-      "duration": 1.1,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_end_b8.wav"
     },
     "sc_night_end_b10": {
-      "beatId": "sc_night_end_b10",
-      "speaker": "日野森志步",
-      "file": "sc_night_end_b10.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_night_end_b10.wav",
-      "duration": 2.02,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_night_end_b10.wav"
     },
     "sc_break_b3": {
-      "beatId": "sc_break_b3",
-      "speaker": "日野森志步",
-      "file": "sc_break_b3.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_break_b3.wav",
-      "duration": 2.02,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_break_b3.wav"
     },
     "sc_break_b4": {
-      "beatId": "sc_break_b4",
-      "speaker": "星乃一歌",
-      "file": "sc_break_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_break_b4.wav",
-      "duration": 1.3,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_break_b4.wav"
     },
     "sc_break_b6": {
-      "beatId": "sc_break_b6",
-      "speaker": "日野森志步",
-      "file": "sc_break_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_break_b6.wav",
-      "duration": 2.14,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_break_b6.wav"
     },
     "sc_break_b7": {
-      "beatId": "sc_break_b7",
-      "speaker": "星乃一歌",
-      "file": "sc_break_b7.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_break_b7.wav",
-      "duration": 2.22,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_break_b7.wav"
     },
     "sc_break_b14": {
-      "beatId": "sc_break_b14",
-      "speaker": "日野森志步",
-      "file": "sc_break_b14.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_break_b14.wav",
-      "duration": 1.1,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_break_b14.wav"
     },
     "sc_break_b15": {
-      "beatId": "sc_break_b15",
-      "speaker": "星乃一歌",
-      "file": "sc_break_b15.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_break_b15.wav",
-      "duration": 2.7,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_break_b15.wav"
     },
     "sc_flee_b4": {
-      "beatId": "sc_flee_b4",
-      "speaker": "日野森志步",
-      "file": "sc_flee_b4.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_flee_b4.wav",
-      "duration": 0.82,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_flee_b4.wav"
     },
     "sc_flee_b6": {
-      "beatId": "sc_flee_b6",
-      "speaker": "日野森志步",
-      "file": "sc_flee_b6.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_flee_b6.wav",
-      "duration": 2.46,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_flee_b6.wav"
     },
     "sc_flee_b7": {
-      "beatId": "sc_flee_b7",
-      "speaker": "日野森志步",
-      "file": "sc_flee_b7.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_flee_b7.wav",
-      "duration": 4.02,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_flee_b7.wav"
     },
     "sc_finale_b10": {
-      "beatId": "sc_finale_b10",
-      "speaker": "天马咲希",
-      "file": "sc_finale_b10.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b10.wav",
-      "duration": 4.28,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b10.wav"
     },
     "sc_finale_b11": {
-      "beatId": "sc_finale_b11",
-      "speaker": "望月穗波",
-      "file": "sc_finale_b11.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b11.wav",
-      "duration": 5.56,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b11.wav"
     },
     "sc_finale_b12": {
-      "beatId": "sc_finale_b12",
-      "speaker": "桃井爱莉",
-      "file": "sc_finale_b12.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b12.wav",
-      "duration": 5.42,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b12.wav"
     },
     "sc_finale_b13": {
-      "beatId": "sc_finale_b13",
-      "speaker": "日野森雫",
-      "file": "sc_finale_b13.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b13.wav",
-      "duration": 4.66,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b13.wav"
     },
     "sc_finale_b14": {
-      "beatId": "sc_finale_b14",
-      "speaker": "桃井爱莉",
-      "file": "sc_finale_b14.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b14.wav",
-      "duration": 3.76,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b14.wav"
     },
     "sc_finale_b15": {
-      "beatId": "sc_finale_b15",
-      "speaker": "日野森志步",
-      "file": "sc_finale_b15.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b15.wav",
-      "duration": 3.22,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b15.wav"
     },
     "sc_finale_b16": {
-      "beatId": "sc_finale_b16",
-      "speaker": "星乃一歌",
-      "file": "sc_finale_b16.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b16.wav",
-      "duration": 2.1,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b16.wav"
     },
     "sc_finale_b18": {
-      "beatId": "sc_finale_b18",
-      "speaker": "天马咲希",
-      "file": "sc_finale_b18.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b18.wav",
-      "duration": 5.68,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b18.wav"
     },
     "sc_finale_b19": {
-      "beatId": "sc_finale_b19",
-      "speaker": "日野森志步",
-      "file": "sc_finale_b19.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b19.wav",
-      "duration": 4.04,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b19.wav"
     },
     "sc_finale_b20": {
-      "beatId": "sc_finale_b20",
-      "speaker": "望月穗波",
-      "file": "sc_finale_b20.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b20.wav",
-      "duration": 6.9,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b20.wav"
     },
     "sc_finale_b21": {
-      "beatId": "sc_finale_b21",
-      "speaker": "日野森雫",
-      "file": "sc_finale_b21.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b21.wav",
-      "duration": 1.58,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b21.wav"
     },
     "sc_finale_b22": {
-      "beatId": "sc_finale_b22",
-      "speaker": "桃井爱莉",
-      "file": "sc_finale_b22.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b22.wav",
-      "duration": 6.74,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b22.wav"
     },
     "sc_finale_b24": {
-      "beatId": "sc_finale_b24",
-      "speaker": "星乃一歌",
-      "file": "sc_finale_b24.wav",
-      "url": "https://raw.githubusercontent.com/Reskonn/moesekai_voice/main/voice_2/sc_finale_b24.wav",
-      "duration": 3.4,
-      "status": "ready"
+      "url": "https://reskonn.github.io/moesekai_voice/voice_2/sc_finale_b24.wav"
     }
   }
 }
